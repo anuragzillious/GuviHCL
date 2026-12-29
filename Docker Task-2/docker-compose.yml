@@ -1,0 +1,7 @@
+services:
+  profile-web:
+    build: .
+    container_name: profile-website
+    ports:
+      - "80:80"
+    restart: unless-stopped
