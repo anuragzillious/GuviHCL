@@ -1,0 +1,10 @@
+services:
+  custom-nginx:
+    build: .
+    image: anuragzillious/custom-nginx-bind:v1
+    container_name: nginx-bind-container
+    ports:
+      - "80:80"
+    volumes:
+      - /var/opt/nginx:/usr/share/nginx/html
+    restart: unless-stopped
